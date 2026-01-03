@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+button {
+  margin: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+nav a {
+  margin-right: 10px;
+}
+ 
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+h2 {
+  margin-top: 20px;
+}
+/* LIGHT MODE */
+body.light {
+  background-color: #f5f5f5;
+  color: #111;
+}
+
+/* DARK MODE */
+body.dark {
+  background-color: #121212;
+  color: #e5e5e5;
+}
+
+/* Cards */
+body.dark div {
+  background-color: #1e1e2f;
+}
+
+/* Buttons */
+body.dark button {
+  background-color: #333;
+  color: white;
+}
+
+/* Links */
+body.dark a {
+  color: #9aa4ff;
+}
+/* Product cards - dark mode polish */
+body.dark div[style*="border"] {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+/* Card text spacing */
+body.dark h4 {
+  color: #f9fafb;
+}
+
+/* Price highlight */
+body.dark p {
+  color: #d1d5db;
+}
+/* Product Card Base */
+.product-card {
+  border: 1px solid #d1d5db;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: white;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover Effect */
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+/* Dark mode support */
+body.dark .product-card {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+body.dark .product-card:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+}
+input[type="text"] {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+body.dark input[type="text"] {
+  background-color: #1f2937;
+  color: white;
+  border-color: #374151;
+}
